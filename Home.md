@@ -1,2 +1,23 @@
-Welcome to the Credit-recommendation-service wiki!
-[ТехЗадание.docx](https://github.com/user-attachments/files/22622465/default.docx)
+# Credit Recommendation Service
+
+## Описание
+Сервис рекомендации кредитных продуктов на основе анализа данных пользователя, машинного обучения и бизнес-правил.
+
+## Стек технологий
+- **Backend**: Java 17, Spring Boot 3.x
+- **Базы данных**: PostgreSQL, Redis (кеш)
+- **ML**: Scikit-learn, Python (микросервис)
+- **API**: REST, Swagger/OpenAPI 3.0
+- **Интеграции**: Telegram Bot API
+- **Контейнеризация**: Docker, Docker Compose
+- **Сборка**: Maven
+
+## Команда
+- [Указать исполнителей]
+
+## Быстрые ссылки
+- [Требования и User Stories](./Требования)
+- [Архитектура приложения](./Архитектура)
+- [REST API документация](./API-Документация)
+- [Развертывание](./Развертывание)
+- [Таблица статусов](./Статусы-реализации)
