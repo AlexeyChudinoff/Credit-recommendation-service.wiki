@@ -1,3 +1,6 @@
+
+### 5. REST API документация (API Documentation)
+```yaml
 openapi: 3.0.0
 info:
   title: Credit Recommendation API
